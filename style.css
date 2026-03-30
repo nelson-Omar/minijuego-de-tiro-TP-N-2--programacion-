@@ -1,0 +1,27 @@
+body{
+    background-color: darkgreen;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#pantalla{
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+}
+
+#contador{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: x-large;
+}
+
+#objetivo{
+    background-image: url(objetivo.jpg);
+    width: 100px;
+    height: 100px;
+    background-size: contain;
+    border-radius: 50px;
+    position: absolute; /* necesario para que js lo pueda mover */
+    transition: 0.1;
+}
